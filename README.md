@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Oakley
 
-<!--
-**oakljen/oakljen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building tools that save time — home automation, dev tooling, and Claude Code plugins.
 
-Here are some ideas to get you started:
+Currently building **Filmkit.studio**, a video/film production tool (in private development), and shipping a real-time multi-output **projection mapping** app in C++/openFrameworks. Deep into Claude Code — writing plugins that cut token cost and surface usage data. I also like bridging old hardware and new software, see Rotary-Pi below.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Projects
+
+| Project | What it does |
+|---|---|
+| [streamdeck-claude-usage](https://github.com/oakljen/streamdeck-claude-usage) | Stream Deck plugin showing Claude Code usage — 5-hour block + weekly spend — across 4 keys |
+| [ollama-coder](https://github.com/oakljen/ollama-coder) | Claude Code plugin that routes code generation to local Ollama models via a haiku agent, for near-zero token cost |
+| [projection-mapper](https://github.com/oakljen/projection-mapper) | C++/openFrameworks app for multi-output projection mapping installations |
+| [Rotary-Pi](https://github.com/oakljen/Rotary-Pi) | Turns a vintage GPO 746 rotary phone into a working SIP extension on a self-hosted Asterisk PBX |
+
+#### Elsewhere
+
+[oakljen.com](https://oakljen.com)
