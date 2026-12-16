@@ -1,0 +1,107 @@
+{
+  "username": "oakljen",
+  "name": "OAKLEY",
+  "role": "IT & customer support by day, automation and self-hosting on the side",
+  "location": "Sydney, AU",
+  "website": "https://oakljen.com",
+  "branch": "main",
+  "font": "ibm-plex-mono",
+
+  "photo": {
+    "file": "photo.jpg",
+    "crop": { "left": 128, "top": 16, "size": 186 },
+    "grid": 40,
+    "backgroundTolerance": 0.08,
+    "gamma": 0.9
+  },
+
+  "about": [
+    { "message": "Building a launcher and off-road dashboards for my BYD Shark 6", "date": "2026-12-07" },
+    { "message": "Shipped inkpad, an S Pen notebook app for Android tablets", "date": "2026-11-28" },
+    { "message": "Started FilmKit, a video and film production tool", "date": "2026-06-29" },
+    { "message": "Turned a GPO 746 rotary phone into a SIP extension", "date": "2026-04-26" },
+    { "message": "Started TrainyTracker: live trains across NSW and Victoria", "date": "2026-02-05" },
+    { "message": "Initial commit: my first website, in plain HTML", "date": "2022-12-02" }
+  ],
+
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "Jetpack Compose", "icon": "jetpackcompose" },
+    { "name": "Android", "icon": "android" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "openFrameworks", "icon": "line:frame" },
+    { "name": "C#", "icon": "line:hash" },
+    { "name": "Raspberry Pi", "icon": "raspberrypi" },
+    { "name": "Asterisk", "icon": "asterisk" },
+    { "name": "Philips Hue", "icon": "philipshue" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Ollama", "icon": "ollama" },
+    { "name": "Claude", "icon": "claude" }
+  ],
+
+  "projects": [
+    {
+      "name": "inkpad",
+      "url": "https://github.com/oakljen/inkpad",
+      "description": "A notebook and drawing app for Android tablets, built around the S Pen: A4 or infinite pages, shape snapping and handwriting to text.",
+      "language": "Kotlin",
+      "tags": ["android", "jetpack-compose", "s-pen"]
+    },
+    {
+      "name": "Rotary-Pi",
+      "url": "https://github.com/oakljen/Rotary-Pi",
+      "description": "A Raspberry Pi Zero 2W inside a vintage GPO 746 rotary phone, making it a working SIP extension on a self-hosted Asterisk PBX.",
+      "language": "Python",
+      "tags": ["raspberry-pi", "asterisk", "sip"]
+    },
+    {
+      "name": "projection-mapper",
+      "url": "https://github.com/oakljen/projection-mapper",
+      "description": "Drives several fixed projector windows from one control UI, for multi-output projection mapping installations.",
+      "language": "C++",
+      "tags": ["openframeworks", "creative-coding"]
+    },
+    {
+      "name": "ollama-coder",
+      "url": "https://github.com/oakljen/ollama-coder",
+      "description": "A Claude Code plugin that hands code generation to local Ollama models through a Haiku agent, for near-zero token cost.",
+      "language": "Python",
+      "tags": ["claude-code", "ollama", "plugin"]
+    }
+  ],
+
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/oakleyjenke/", "icon": "instagram", "alt": "Instagram: @oakleyjenke" },
+    { "label": "GitHub", "url": "https://github.com/oakljen", "icon": "github", "alt": "GitHub: oakljen" },
+    { "label": "oakljen.com", "url": "https://oakljen.com", "icon": "line:globe", "alt": "Website: oakljen.com" },
+    { "label": "Email", "url": "mailto:enquirys@oakljen.com", "icon": "line:mail", "alt": "Email: enquirys@oakljen.com" }
+  ],
+
+  "languages": {
+    "top": 4,
+    "exclude": []
+  },
+
+  "colors": {
+    "light": {
+      "bg": "#F1F4F5",
+      "border": "#D3DCDF",
+      "text": "#14191C",
+      "muted": "#4E585C",
+      "accent": "#14727B",
+      "squares": ["#DFE6E8", "#A6ECEC", "#42E0E0", "#22A3A9", "#14727B"]
+    },
+    "dark": {
+      "bg": "#14191C",
+      "border": "#283236",
+      "text": "#F1F4F5",
+      "muted": "#9AA8AC",
+      "accent": "#42E0E0",
+      "squares": ["#1F272B", "#10464C", "#14727B", "#25A9AF", "#42E0E0"]
+    }
+  }
+}
