@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About OAKLEY, as a git log: Building a launcher and off-road dashboards for my BYD Shark 6 (12 days ago); Shipped inkpad, an S Pen notebook app for Android tablets (3 weeks ago); Started FilmKit, a video and film production tool (6 months ago); Turned a GPO 746 rotary phone into a SIP extension (8 months ago); Started TrainyTracker: live trains across NSW and Victoria (10 months ago); Initial commit: my first website, in plain HTML (4 years ago)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About OAKLEY, as a git log: Building a launcher and off-road dashboards for my BYD Shark 6 (13 days ago); Shipped inkpad, an S Pen notebook app for Android tablets (3 weeks ago); Started FilmKit, a video and film production tool (6 months ago); Turned a GPO 746 rotary phone into a SIP extension (8 months ago); Started TrainyTracker: live trains across NSW and Victoria (10 months ago); Initial commit: my first website, in plain HTML (4 years ago)."></picture>
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub activity: 399 commits, 13 PRs, 4 issues, 1 stars, 21 repos, 2 followers."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Kotlin 40.5%, HTML 21.5%, Python 12.9%, JavaScript 12.0%, Other 13.1%."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub activity: 401 commits, 13 PRs, 4 issues, 1 stars, 22 repos, 2 followers."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Kotlin 40.0%, HTML 21.3%, JavaScript 13.0%, Python 12.7%, Other 12.9%."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph for the past year: 175 contributions, current streak 0 days, longest streak in the past year 2 days (Dec 15 – Dec 16)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph for the past year: 178 contributions, current streak 1 day, longest streak in the past year 2 days (Dec 15 – Dec 16)."></picture>
 </p>
 
 <p align="center">
