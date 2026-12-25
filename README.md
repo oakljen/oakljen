@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About OAKLEY, as a git log: Building a launcher and off-road dashboards for my BYD Shark 6 (2 weeks ago); Shipped inkpad, an S Pen notebook app for Android tablets (4 weeks ago); Started FilmKit, a video and film production tool (6 months ago); Turned a GPO 746 rotary phone into a SIP extension (8 months ago); Started TrainyTracker: live trains across NSW and Victoria (11 months ago); Initial commit: my first website, in plain HTML (4 years ago)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About OAKLEY, as a git log: Building a launcher and off-road dashboards for my BYD Shark 6 (3 weeks ago); Shipped inkpad, an S Pen notebook app for Android tablets (4 weeks ago); Started FilmKit, a video and film production tool (6 months ago); Turned a GPO 746 rotary phone into a SIP extension (8 months ago); Started TrainyTracker: live trains across NSW and Victoria (11 months ago); Initial commit: my first website, in plain HTML (4 years ago)."></picture>
 </p>
 
 <p align="center">
